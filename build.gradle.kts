@@ -13,7 +13,7 @@ plugins {
 group = "io.github.sgtsilvio.gradle"
 
 metadata {
-    readableName = "Gradle Structure Plugin"
+    readableName = "Structure Gradle Plugin"
     description = "Gradle plugin to ease structuring and naming projects"
     license {
         apache2()

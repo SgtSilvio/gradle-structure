@@ -1,4 +1,4 @@
-# Gradle Structure Plugin
+# Structure Gradle Plugin
 
 [![Gradle Plugin Portal](https://img.shields.io/gradle-plugin-portal/v/io.github.sgtsilvio.gradle.structure?color=brightgreen&style=for-the-badge)](https://plugins.gradle.org/plugin/io.github.sgtsilvio.gradle.structure)
 [![GitHub](https://img.shields.io/github/license/sgtsilvio/gradle-structure?color=brightgreen&style=for-the-badge)](LICENSE)
