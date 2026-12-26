@@ -13,6 +13,7 @@ plugins {
 group = "io.github.sgtsilvio.gradle"
 
 metadata {
+    moduleName = "$group.structure"
     readableName = "Structure Gradle Plugin"
     description = "Gradle plugin to ease structuring and naming projects"
     license {
@@ -31,6 +32,7 @@ metadata {
 
 kotlin {
     jvmToolchain(25)
+    compilerOptions.moduleName = metadata.moduleName
 }
 
 tasks.compileKotlin {
@@ -54,8 +56,8 @@ repositories {
 gradlePlugin {
     plugins {
         create("structure") {
-            id = "$group.$name"
-            implementationClass = "$group.$name.StructurePlugin"
+            id = metadata.moduleName.get()
+            implementationClass = "${metadata.moduleName.get()}.StructurePlugin"
             tags = listOf("project-structure", "multi-project", "subprojects", "project-naming")
             compatibility {
                 features {
